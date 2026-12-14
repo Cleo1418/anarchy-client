@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "anarchyclient",
+	"version": "${version}",
+	"name": "Anarchy Client",
+	"description": "Client-Mod fuer Anarchy-Server (Fabric 1.21.11)",
+	"authors": ["du"],
+	"license": "CC0-1.0",
+	"icon": "assets/anarchyclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.anarchy.AnarchyClient"]
+	},
+	"mixins": [
+		{
+			"config": "anarchyclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
